@@ -1,0 +1,16 @@
+{
+	"name": "adf-godaddy-vsplash-dev",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "centralindia",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "9eb9c42d-6a13-45cd-9655-18a531e9041b",
+		"tenantId": "10c5ecdd-ebba-410a-9697-4405f2ef1e34"
+	}
+}
